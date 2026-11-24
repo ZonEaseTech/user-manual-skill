@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.env
+.env.*
+/private/
+/history/
+/assets/
+*.docx
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.zip
+*.pem
+*.key
