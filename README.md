@@ -2,6 +2,8 @@
 
 **带上你自己的项目资料就能用，不需要任何特定产品的源码或私人仓库。**
 
+这是独立的公共技能仓库，任何人都可查看和下载，不要求加入团队、取得私人仓库权限或拥有某个项目。仓库由团队维护，但技能不绑定团队、品牌或业务系统。
+
 这是供 AI Agent 使用的公共写作技能，不是独立运行的程序。它先识别系统、角色和本次范围，再按统一标准制作：
 
 - **客服详细版**：前置条件、入口、步骤、结果及必要的问题处理，供内部学习与查阅。
@@ -24,7 +26,7 @@ flowchart TD
 安装到支持 `SKILL.md` 的 AI Agent。以 Codex 为例：
 
 ```bash
-git clone https://github.com/youthqx/user-manual-skill.git "$HOME/.codex/skills/user-manual"
+git clone https://github.com/ZonEaseTech/user-manual-skill.git "$HOME/.codex/skills/user-manual"
 ```
 
 目标目录已存在时先备份，不要覆盖自己的修改。其他 Agent 使用各自支持的技能目录。
