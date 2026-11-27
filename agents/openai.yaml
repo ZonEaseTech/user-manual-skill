@@ -1,4 +1,4 @@
 interface:
-  display_name: "TTPOS 双版本操作手册"
-  short_description: "为客服与用户分别提供详细、精简两版中英泰 Word 和 PDF 操作手册"
-  default_prompt: "使用 $ttpos-user-manual 制作 TTPOS 客服详细版与用户精简版，并分别输出中英泰 Word 和 PDF。"
+  display_name: "操作手册编写"
+  short_description: "用自己的系统地址或资料识别项目，编写详细与精简两版中英泰 Word/PDF 手册"
+  default_prompt: "使用 $user-manual，依据我提供的系统地址、获授权测试账号或项目资料识别实际流程，确认本次范围后制作客服详细版和用户精简版中英泰 Word/PDF；源码不是前提。"
